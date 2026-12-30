@@ -8,3 +8,8 @@ app.listen(3000,"0.0.0.0",()=>{
 app.get('/', (req, res) => {
     res.send('Hello! Node.js server is running.');
 });
+
+
+app.get('/', (req, res) => {
+    res.send('register page done');
+});
