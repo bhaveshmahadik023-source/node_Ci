@@ -4,3 +4,7 @@ const app=express()
 app.listen(3000,"0.0.0.0",()=>{
     console.log("server is running");
 })
+
+app.get('/', (req, res) => {
+    res.send('Hello! Node.js server is running.');
+});
