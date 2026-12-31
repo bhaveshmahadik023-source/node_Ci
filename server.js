@@ -13,3 +13,7 @@ app.get('/', (req, res) => {
 app.get('/', (req, res) => {
     res.send('register page done');
 });
+
+app.get('/', (req, res) => {
+    res.send('login page done');
+});
